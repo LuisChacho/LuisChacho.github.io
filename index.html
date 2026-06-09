@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección Numérico 1 - Simulador Universitario</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Pantalla de Inicio -->
+        <div id="screen-start" class="screen-start">
+            <h1>RAZONAMIENTO NUMÉRICO</h1>
+            <p class="subtitle">¡Bienvenido al show de la agilidad mental! Demuestra tu nivel y asegura tu ingreso a la universidad.</p>
+            <button id="btn-play" class="btn-action" autofocus>¡Jugar Ahora!</button>
+        </div>
+
+        <!-- Pantalla de Juego -->
+        <div id="screen-game" class="hidden">
+            <div class="game-header">
+                <span id="question-counter">Pregunta: 1/50</span>
+                <span id="score-display" class="score-board">Premios: 0 PTS</span>
+            </div>
+            
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <!-- Sección de Comodines -->
+            <div class="lifelines">
+                <button id="ll-5050" class="lifeline-btn" title="Elimina dos opciones incorrectas">50/50</button>
+                <button id="ll-minus-one" class="lifeline-btn" title="Oculta una opción incorrecta">Eliminar 1</button>
+                <button id="ll-phone" class="lifeline-btn" title="Llamada a un experto">📞 Llamada</button>
+                <button id="ll-public" class="lifeline-btn" title="Consulta la opinión del público">📊 Público</button>
+            </div>
+
+            <!-- Output de Comodines -->
+            <div id="lifeline-output" class="modal-lifeline hidden"></div>
+
+            <!-- Caja de la Pregunta -->
+            <div class="question-box">
+                <span id="question-category" class="category-tag">Categoría</span>
+                <p id="question-text" class="question-text">Cargando reactivo numérico...</p>
+            </div>
+
+            <!-- Rejilla de Opciones -->
+            <div id="options-grid" class="options-grid"></div>
+
+            <!-- Caja de Retroalimentación -->
+            <div id="feedback-box" class="feedback-box hidden">
+                <p id="feedback-title" class="feedback-title"></p>
+                <p id="feedback-text"></p>
+            </div>
+
+            <button id="btn-next" class="btn-action hidden">Siguiente Pregunta</button>
+        </div>
+
+        <!-- Pantalla del Final del Juego -->
+        <div id="screen-end" class="screen-start hidden">
+            <h1>¡Fin de la Lección!</h1>
+            <p id="final-results-text" style="font-size: 1.4rem; margin: 20px 0; font-weight: bold; color: #16a34a;"></p>
+            <p id="final-motivational" style="margin-bottom: 30px; color: #64748b;"></p>
+            <button id="btn-restart" class="btn-action">Intentar de Nuevo</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
